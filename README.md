@@ -1,0 +1,2 @@
+# PROJEKT2_INFORMATYKA_2025-2026
+Projekt Python
